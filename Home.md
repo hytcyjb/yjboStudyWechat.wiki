@@ -1,1 +1,1 @@
-Welcome to the yjboStudyWechat wiki!
+欢迎访问我的微信小程序（喜欢就给个star呗）
